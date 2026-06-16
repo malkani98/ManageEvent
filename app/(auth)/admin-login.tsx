@@ -100,6 +100,7 @@ export default function AdminLoginScreen() {
           <View style={styles.formContainer}>
             <TextInput
               placeholder="Admin Email"
+              placeholderTextColor="#9ca3af"
               value={email}
               onChangeText={setEmail}
               style={styles.input}
@@ -114,6 +115,7 @@ export default function AdminLoginScreen() {
             <TextInput
               ref={passwordInputRef}
               placeholder="Password"
+              placeholderTextColor="#9ca3af"
               value={password}
               onChangeText={setPassword}
               style={styles.input}
@@ -206,12 +208,6 @@ const styles = StyleSheet.create({
     fontWeight: "800",
     letterSpacing: 0.5,
   },
-  // logo: {
-  //   width: 72,
-  //   height: 72,
-  //   resizeMode: "contain",
-  //   marginBottom: 12,
-  // },
   title: { fontSize: 32, fontWeight: "700", marginBottom: 6, color: "#111827" },
   subtitle: { fontSize: 16, color: "#6b7280" },
   formContainer: {
@@ -220,13 +216,13 @@ const styles = StyleSheet.create({
   input: {
     height: 54,
     borderWidth: 1,
-    borderColor: "#e5e7eb",
+    borderColor: "#d1d5db",
     borderRadius: 16,
     paddingHorizontal: 16,
     marginBottom: 16,
     fontSize: 16,
     color: "#111827",
-    backgroundColor: "#f9fafb",
+    backgroundColor: "#f3f4f6",
   },
   button: {
     backgroundColor: "#dc2626",

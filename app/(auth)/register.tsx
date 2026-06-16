@@ -1,5 +1,6 @@
+import { Ionicons } from "@expo/vector-icons";
 import { Link, useRouter } from "expo-router";
-import { useState, useRef } from "react";
+import { useRef, useState } from "react";
 import {
   ActivityIndicator,
   Alert,
@@ -13,7 +14,6 @@ import {
   View,
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Ionicons } from "@expo/vector-icons";
 
 import { createUserWithEmailAndPassword } from "firebase/auth";
 import { doc, setDoc } from "firebase/firestore";
@@ -112,6 +112,7 @@ export default function RegisterScreen() {
           <View style={styles.formContainer}>
             <TextInput
               placeholder="Full Name"
+              placeholderTextColor="#9ca3af"
               value={fullName}
               onChangeText={setFullName}
               style={styles.input}
@@ -125,6 +126,7 @@ export default function RegisterScreen() {
             <TextInput
               ref={emailInputRef}
               placeholder="Email"
+              placeholderTextColor="#9ca3af"
               value={email}
               onChangeText={setEmail}
               style={styles.input}
@@ -140,6 +142,7 @@ export default function RegisterScreen() {
               <TextInput
                 ref={passwordInputRef}
                 placeholder="Password"
+                placeholderTextColor="#9ca3af"
                 value={password}
                 onChangeText={setPassword}
                 style={styles.passwordInput}
@@ -167,6 +170,7 @@ export default function RegisterScreen() {
               <TextInput
                 ref={confirmPasswordInputRef}
                 placeholder="Confirm Password"
+                placeholderTextColor="#9ca3af"
                 value={confirmPassword}
                 onChangeText={setConfirmPassword}
                 style={styles.passwordInput}

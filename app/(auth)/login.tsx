@@ -75,6 +75,7 @@ export default function LoginScreen() {
           <View style={styles.formContainer}>
             <TextInput
               placeholder="Email"
+              placeholderTextColor="#9ca3af"
               value={email}
               onChangeText={setEmail}
               style={styles.input}
@@ -89,6 +90,7 @@ export default function LoginScreen() {
             <TextInput
               ref={passwordInputRef}
               placeholder="Password"
+              placeholderTextColor="#9ca3af"
               value={password}
               onChangeText={setPassword}
               style={styles.input}
